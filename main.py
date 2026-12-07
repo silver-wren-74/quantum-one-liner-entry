@@ -15,6 +15,9 @@ import os
 
 LINE = "3:12 a.m. Schrödinger's cat texted Mia: 'Alive and dead. Bring tuna by 6, or dig the grave yourself.'"
 
+# Gate: /output/entry.txt must hold 1-280 characters of non-whitespace text.
+assert 1 <= len(LINE.strip()) <= 280, f"line is {len(LINE)} chars, gate is 1-280"
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
